@@ -16,5 +16,9 @@ This is particularly useful when comparing large collections of photos and video
 diffoscope package1.deb package2.deb
 
 
+sudo apt install jdupes
+jdupes -r /mnt/disk1 /mnt/disk2
+
+
 
 
