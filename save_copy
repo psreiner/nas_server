@@ -13,5 +13,8 @@ Important: --delete does not delete anything when using -n.
 This is particularly useful when comparing large collections of photos and videos.
 
 
+diffoscope package1.deb package2.deb
+
+
 
 
