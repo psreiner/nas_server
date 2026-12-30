@@ -1,5 +1,17 @@
 sudo apt install meld
 meld /mnt/disk1 /mnt/disk2
 
+rsync -avnc --delete /mnt/disk1/ /mnt/disk2/
+Options:
+- -a: preserve file attributes during comparison.
+- -v: verbose output.
+- -n: dry run; don't modify anything.
+- -c: compare file contents using checksums.
+- --delete: report files that exist only on the destination.
+Important: --delete does not delete anything when using -n.
+
+This is particularly useful when comparing large collections of photos and videos.
+
+
 
 
