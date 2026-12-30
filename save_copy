@@ -1,1 +1,5 @@
+sudo apt install meld
+meld /mnt/disk1 /mnt/disk2
+
+
 
