@@ -2,7 +2,9 @@ sudo apt install meld
 meld /mnt/disk1 /mnt/disk2
 
 rsync -avnc --delete /mnt/disk1/ /mnt/disk2/
-rsync -avnc --delete /media/raid_2g /media/raid_4g
+rsync -avnc --delete /media/raid_2g/ /media/raid_4g/
+rsync -anc --delete /media/raid_4g/ /media/raid_2g/
+
 
 Options:
 - -a: preserve file attributes during comparison.
@@ -14,6 +16,7 @@ Important: --delete does not delete anything when using -n.
 
 This is particularly useful when comparing large collections of photos and videos.
 
+/ is very important. Must be there.
 
 diffoscope package1.deb package2.deb
 
@@ -21,6 +24,6 @@ diffoscope package1.deb package2.deb
 sudo apt install jdupes
 jdupes -r /mnt/disk1 /mnt/disk2
 
-
-
+ssh-keygen -t ed25519 -C "truenas"
+ssh-copy-id truenas_admin@192.168.1.101
 
