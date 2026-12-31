@@ -2,6 +2,8 @@ sudo apt install meld
 meld /mnt/disk1 /mnt/disk2
 
 rsync -avnc --delete /mnt/disk1/ /mnt/disk2/
+rsync -avnc --delete /media/raid_2g /media/raid_4g
+
 Options:
 - -a: preserve file attributes during comparison.
 - -v: verbose output.
