@@ -29,3 +29,4 @@ ssh-copy-id truenas_admin@192.168.1.101
 
 hostname -I
 rsync -av /media/raid_2g/ 192.168.1.103:/mnt/wd_stripe_2g_tmp/wd_stripe_2g_tmp/
+rsync -av /media/raid_2g/ 192.168.1.103:/mnt/wd_4t/nfs_4t/
